@@ -5,10 +5,10 @@ Machine learning project classifying SARS-CoV-2 mutations by frequency and genom
 
 ## Project Structure
 SARS-CoV-2-Mutation-Classification/
-├── data/sars_cov_2.msa
-├── notebooks/analysis.ipynb
-├── models/ (trained ML models)
-├── results/ (outputs & visualizations)
+├── data/sequences.fasta
+├── notebooks/SARS_CoV_2_Classification_model_for_viral_mutations_using_ML.ipynb
+├── models/ models.py
+├── results/ mutation_classification_project_full.csv
 └── requirements.txt
 
 ## Features
